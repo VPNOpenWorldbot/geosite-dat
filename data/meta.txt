@@ -1,0 +1,18 @@
+# meta.txt — Facebook / Instagram / WhatsApp / Threads
+
+facebook.com
+fbcdn.net
+fb.com
+fb.me
+messenger.com
+
+instagram.com
+cdninstagram.com
+ig.me
+
+whatsapp.com
+whatsapp.net
+cdn.whatsapp.net
+wa.me
+
+threads.net

@@ -1,0 +1,50 @@
+# ai.txt — AI-сервисы отдельной категорией.
+# Используется как "geosite:ai" если хочется
+# отдельный роутинг только для AI.
+
+openai.com
+chatgpt.com
+oaistatic.com
+oaiusercontent.com
+
+anthropic.com
+claude.ai
+
+gemini.google.com
+aistudio.google.com
+makersuite.google.com
+
+perplexity.ai
+
+midjourney.com
+character.ai
+character.io
+
+huggingface.co
+replicate.com
+runwayml.com
+
+stability.ai
+stablediffusionweb.com
+
+suno.com
+suno.ai
+
+elevenlabs.io
+heygen.com
+synthesia.io
+
+leonardo.ai
+civitai.com
+
+cohere.com
+cohere.ai
+
+mistral.ai
+deepseek.com
+
+# Reasoning/coding helpers
+cursor.sh
+cursor.com
+v0.dev
+bolt.new

@@ -1,0 +1,372 @@
+# ru-blocked.txt
+# Основной список заблокированных / ограниченных в РФ ресурсов.
+# Используется в роутинге как "geosite:ru-blocked".
+#
+# Категория включает: Meta, OpenAI, Anthropic, Discord, LinkedIn,
+# X/Twitter, Reddit, Signal, BBC, Medusa, YouTube (замедление),
+# большинство западных AI-сервисов и медиа.
+#
+# Обновление: апрель 2026
+#
+# Формат:
+#   example.com          -> domain (суффикс): example.com + *.example.com
+#   full:api.example.com -> только точно api.example.com
+#   regex:...            -> регулярка
+#   keyword:...          -> подстрока
+
+# ==========================
+# META (Facebook/Instagram/WhatsApp)
+# ==========================
+facebook.com
+fbcdn.net
+fb.com
+fb.me
+messenger.com
+instagram.com
+cdninstagram.com
+ig.me
+whatsapp.com
+whatsapp.net
+cdn.whatsapp.net
+wa.me
+threads.net
+
+# ==========================
+# AI сервисы (OpenAI / Anthropic / etc)
+# ==========================
+openai.com
+chatgpt.com
+oaistatic.com
+oaiusercontent.com
+chat.openai.com
+api.openai.com
+
+anthropic.com
+claude.ai
+
+gemini.google.com
+aistudio.google.com
+makersuite.google.com
+
+perplexity.ai
+pplx.ai
+
+midjourney.com
+character.ai
+character.io
+
+huggingface.co
+replicate.com
+runwayml.com
+
+stability.ai
+stablediffusionweb.com
+
+suno.com
+suno.ai
+
+elevenlabs.io
+heygen.com
+synthesia.io
+
+leonardo.ai
+civitai.com
+
+cohere.com
+cohere.ai
+
+mistral.ai
+deepseek.com
+
+# ==========================
+# Мессенджеры / VoIP
+# ==========================
+discord.com
+discord.gg
+discordapp.com
+discordapp.net
+dis.gd
+
+signal.org
+signal.art
+
+# Telegram в основном через IP, но для DNS тоже:
+telegram.org
+telegram.me
+t.me
+tdesktop.com
+
+viber.com
+
+# ==========================
+# Социальные сети
+# ==========================
+twitter.com
+x.com
+t.co
+twimg.com
+twitterinc.com
+
+linkedin.com
+licdn.com
+lnkd.in
+
+reddit.com
+redd.it
+redditmedia.com
+redditstatic.com
+
+snapchat.com
+snap.com
+sc-cdn.net
+
+tiktok.com
+tiktokcdn.com
+tiktokcdn-us.com
+tiktokv.com
+musical.ly
+
+pinterest.com
+pinimg.com
+
+# ==========================
+# Медиа / новости (независимые / иностранные)
+# ==========================
+bbc.com
+bbc.co.uk
+bbci.co.uk
+
+meduza.io
+meduza.live
+
+svoboda.org
+azattyk.org
+rferl.org
+azatutyun.am
+
+dw.com
+deutschewelle.com
+
+theins.ru
+theins.press
+
+currenttime.tv
+
+novayagazeta.eu
+novayagazeta.ru
+
+republic.ru
+the-village.ru
+
+zona.media
+holod.media
+mediazona.ca
+
+voanews.com
+voa.gov
+
+nytimes.com
+washingtonpost.com
+theguardian.com
+
+economist.com
+
+# ==========================
+# Корпоративные инструменты
+# ==========================
+notion.so
+notion.site
+notionusercontent.com
+
+slack.com
+slack-edge.com
+slack-files.com
+
+figma.com
+figmausercontent.com
+
+miro.com
+miro.io
+
+trello.com
+
+asana.com
+
+atlassian.com
+atlassian.net
+jira.com
+bitbucket.org
+
+github.com
+githubusercontent.com
+github.io
+githubassets.com
+
+gitlab.com
+
+# ==========================
+# Почта / облака (западные)
+# ==========================
+protonmail.com
+proton.me
+protonvpn.com
+
+tutanota.com
+tuta.com
+
+mega.nz
+mega.io
+mega.co.nz
+
+dropbox.com
+dropboxusercontent.com
+
+# Google drive и подобное обычно не заблокированы, не добавляю
+
+# ==========================
+# Стриминг / видео (заблокированы или замедлены)
+# ==========================
+youtube.com
+youtubei.googleapis.com
+ytimg.com
+googlevideo.com
+youtu.be
+
+netflix.com
+nflxvideo.net
+nflximg.net
+nflxso.net
+nflxext.com
+
+hulu.com
+disneyplus.com
+hbomax.com
+max.com
+
+twitch.tv
+ttvnw.net
+jtvnw.net
+
+vimeo.com
+vimeocdn.com
+
+# ==========================
+# Игры / Steam / геймерские сервисы (частичные блоки)
+# ==========================
+epicgames.com
+unrealengine.com
+
+# Steam обычно работает, но некоторые серверы ограничены
+steampowered.com
+steamcommunity.com
+steamstatic.com
+steamusercontent.com
+steamcontent.com
+
+battle.net
+blizzard.com
+
+origin.com
+ea.com
+
+# ==========================
+# Финансы / крипто
+# ==========================
+binance.com
+binance.us
+bnbchain.org
+
+coinbase.com
+
+kraken.com
+
+bybit.com
+
+okx.com
+
+huobi.com
+
+paypal.com
+paypalobjects.com
+
+stripe.com
+
+wise.com
+revolut.com
+
+# ==========================
+# VPN-related (для DNS/обновления клиентов)
+# ==========================
+cloudflare.com
+cloudflareinsights.com
+
+nordvpn.com
+expressvpn.com
+surfshark.com
+mullvad.net
+ivpn.net
+
+# ==========================
+# Прочее популярное
+# ==========================
+# Medium (частично заблокирован)
+medium.com
+
+# Patreon
+patreon.com
+
+# Onlyfans
+onlyfans.com
+
+# DeepL
+deepl.com
+
+# Wayback Machine (архив)
+archive.org
+web.archive.org
+
+# Genius (лирика)
+genius.com
+
+# IMDB
+imdb.com
+
+# Rotten Tomatoes
+rottentomatoes.com
+
+# Spotify (частично)
+spotify.com
+spotifycdn.com
+scdn.co
+
+# Amazon Music/Prime
+amazon.com
+amazonvideo.com
+primevideo.com
+
+# Soundcloud
+soundcloud.com
+sndcdn.com
+
+# Pornhub / взрослый контент (обычно заблокирован)
+keyword:pornhub
+keyword:xvideos
+
+# Tumblr
+tumblr.com
+tumblr.co
+
+# Flickr
+flickr.com
+staticflickr.com
+
+# Imgur
+imgur.com
+
+# 9gag
+9gag.com
+9cache.com
+
+# Wikileaks
+wikileaks.org
+wikileaks.com
